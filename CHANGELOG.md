@@ -1,6 +1,23 @@
 Changelog
 =========
 
+1.3.0-pre
+---------
+
+- Introduce compatibility with applications that are using jDao API of Jelix 1.8
+  and lower: classes of JelixDao inherit from some empty classes or empty interfaces
+  having the name of old implementation, so objects can be passed to functions that
+  have parameters typed with these classes (`jDaoConditions`, `jDaoFactoryBase`,
+  `jDaoRecordBase`, `jDaoXmlException`). This feature will be removed into the
+  next major version of JelixDao.
+
+
+1.2.1 (2026-12-09)
+------------------
+
+- Fix SQLite single-quote escaping when using date expression (patch by José Macau)
+- Fix tests with PHP 8.6 (notice about deprecation of is_integer)
+
 1.2.0 (2026-04-02)
 ------------------
 
@@ -20,12 +37,6 @@ Changelog
 - **New class `CustomClassFile`** that is replacing `CustomRecordClassFile` (which is now deprecated)
 - Fix deprecation warning with PHP 8.4 and 8.5
 - Fix generator: better generated joins
-- Introduce compatibility with applications that are using jDao API of Jelix 1.8 
-  and lower: classes of JelixDao inherit from some empty classes or empty interfaces
-  having the name of old implementation, so objects can be passed to functions that
-  have parameters typed with these classes (`jDaoConditions`, `jDaoFactoryBase`, 
-  `jDaoRecordBase`, `jDaoXmlException`). This feature will be removed into the
-  next major version of JelixDao.
 
 Drop support of PHP 8.1 and lower versions.
 
