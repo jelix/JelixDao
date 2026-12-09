@@ -1,6 +1,12 @@
 Changelog
 =========
 
+1.2.1 (2026-12-09)
+------------------
+
+- Fix SQLite single-quote escaping when using date expression (patch by José Macau)
+- Fix tests with PHP 8.6 (notice about deprecation of is_integer)
+
 1.2.0 (2026-04-02)
 ------------------
 
