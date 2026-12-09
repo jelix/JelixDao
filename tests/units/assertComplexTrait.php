@@ -1,7 +1,7 @@
 <?php
 /**
  * @author      Laurent Jouanneau
- * @copyright   2006-2020 Laurent Jouanneau
+ * @copyright   2006-2026 Laurent Jouanneau
  * @link        https://jelix.org
  * @licence     GNU Lesser General Public Licence see LICENCE file or http://www.gnu.org/licenses/lgpl.html
  */
@@ -144,7 +144,7 @@ trait AssertComplexTrait
                 return true;
             case 'int':
             case 'integer':
-                $this->assertTrue(is_integer($value), $name.': not an integer ('.$value.') '.$errormessage);
+                $this->assertTrue(is_int($value), $name.': not an integer ('.$value.') '.$errormessage);
                 if (isset($xml['value'])) {
                     $this->assertEquals(intval((string)$xml['value']), $value, $name.': bad int value. '.$errormessage);
                 }
